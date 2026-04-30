@@ -138,7 +138,7 @@ async function runAlgo() {
   let source = parseInt(document.getElementById("source").value);
   if (isNaN(source)) source = 0;
 
-  let res = await fetch("http://localhost:3001/run", {
+  let res = await fetch("/run", {
     method: "POST",
     headers: {
       "Content-Type": "application/json"
@@ -182,7 +182,7 @@ async function uploadFile() {
   formData.append("file", file);
 
   try {
-    const res = await fetch("http://localhost:3001/upload", {
+    const res = await fetch("/upload", {
       method: "POST",
       body: formData
     });

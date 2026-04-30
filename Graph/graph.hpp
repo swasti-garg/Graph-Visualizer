@@ -15,14 +15,7 @@
 #include "mst/kruskal.hpp"
 #include "mst/prim.hpp"
 
-// scc
-#include "scc/scc.hpp"   // make sure filename matches
-
 // topo
 #include "topo/topo_sort.hpp"
-
-// tree
-#include "tree_engine/lca.hpp"
-#include "tree_engine/subtree.hpp"
 
 #endif
