@@ -4,7 +4,7 @@ An interactive web-based platform to **build, analyze, and visualize graph algor
 
 ---
 
-## 🔍 Overview
+## Overview
 
 This project enables users to:
 
@@ -16,11 +16,11 @@ This project enables users to:
 It combines **systems programming (C++)**, **backend integration (Node.js)**, and **frontend visualization** into a unified application.
 
 ---
-## 🌐 Live Demo
+## Live Demo
 
 https://graph-visualizer-4iod.onrender.com
 
-## ✨ Key Features
+## Key Features
 
 - 🎯 **Interactive Graph Builder**
   - Add nodes and edges dynamically  
@@ -47,7 +47,7 @@ https://graph-visualizer-4iod.onrender.com
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 **Frontend**
 - HTML, CSS, JavaScript  
@@ -66,19 +66,21 @@ https://graph-visualizer-4iod.onrender.com
 
 ---
 
-## 🧠 Architecture
-Frontend (UI)
-↓
-Node.js Server (API Layer)
-↓
-C++ Engine (Algorithm Execution)
-↓
-Response → Visualization
+## Architecture
 
+```
+Frontend (UI)
+   ↓
+Node.js Server (API Layer)
+   ↓
+C++ Engine (Algorithm Execution)
+   ↓
+Response → Visualization
+```
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 1. User creates graph manually OR uploads a `.cpp` file  
 2. If uploaded:
@@ -92,33 +94,43 @@ Response → Visualization
 
 ---
 
-## 🚀 Local Setup
+## Local Setup
 
 ### 1. Clone repository
+```
 git clone <your-repo-url>
 cd cp-project
+```
 
 ### 2. Install dependencies
+```
 npm install
+```
 
 ### 3. Compile C++ engine
+```
 g++ backend/main.cpp -o backend/engine
+```
 
 ### 4. Add environment variable
+
 Create a `.env` file:
+```
 GEMINI_API_KEY=your_api_key_here
+```
 
 ### 5. Run server
+```
 node server.js
-
+```
 
 ### 6. Open in browser
+```
 http://localhost:3001
-
-
+```
 ---
 
-## 🌐 Deployment
+## Deployment
 
 The application is deployed using **Render**, enabling:
 
@@ -129,7 +141,7 @@ The application is deployed using **Render**, enabling:
 
 ---
 
-## 📌 Future Improvements
+## Future Improvements
 
 - Add more algorithms (MST, Floyd-Warshall, etc.)  
 - Improve animation smoothness  
@@ -139,7 +151,7 @@ The application is deployed using **Render**, enabling:
 
 ---
 
-## 💡 Key Learnings
+## Key Learnings
 
 - Integration of **C++ with Node.js backend**  
 - Handling **child processes and inter-process communication**  
@@ -148,13 +160,13 @@ The application is deployed using **Render**, enabling:
 
 ---
 
-## 👤 Author
+## Author
 
 **Swasti**  
 B.Tech CSE (2nd Year)
 
 ---
 
-## ⭐ Contribution
+## Contribution
 
 Feel free to fork this repository and contribute!
